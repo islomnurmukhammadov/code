@@ -1,0 +1,77 @@
+# Python bytecode and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+/build/
+/dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment and secret files
+.env
+.env.*
+*.env
+.envrc
+!.env.example
+!.env.sample
+!.env.template
+!*.example.env
+/secrets/
+*.pem
+*.key
+
+# Local databases and Compose PostgreSQL storage
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+/data/db/
+
+# IDE and macOS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+
+# Logs and temporary files
+*.log
+*.pid
+*.tmp
+*.swp
+*.swo
+*~
+/logs/
+/tmp/
+
+# Test, coverage, and tooling output
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+/htmlcov/
+/coverage.xml
+/coverage.json
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# Generated Django static files
+/staticfiles/
+/static_collected/
+/data/
